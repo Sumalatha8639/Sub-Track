@@ -1,9 +1,17 @@
+
 # Local tools and data (portable MySQL, Mailpit)
 .tools/
 
 # Secrets
 .env
 *.env.local
+
+# Environment files
+.env*
+!.env.example
+**/.env*
+!**/.env.example
+postman/SubTrack.local.postman_environment.json
 
 # Backend
 backend/target/
