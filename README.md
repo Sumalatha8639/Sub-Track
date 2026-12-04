@@ -146,3 +146,23 @@ postman/    API test collection + local environment
 scripts/    dev-services.ps1 (MySQL + Mailpit), start-demo.ps1, run-jobs.ps1
 .tools/     portable MySQL and Mailpit (not committed)
 ```
+
+
+---
+
+## Application Screenshots
+
+### Login Page
+![Login](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Analytics
+![Analytics](screenshots/Analytics.png)
+
+### Subscription Details
+![Subscription Details](screenshots/subscription.png)
+
+### Add New Subscription
+![Add Subscription](screenshots/add_subscription.png)
